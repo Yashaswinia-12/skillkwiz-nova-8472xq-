@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f3ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient><linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="1600" height="600" rx="28" fill="url(#bg)"/>
+<circle cx="1420" cy="120" r="210" fill="#ede9fe"/><circle cx="1480" cy="500" r="240" fill="#dbeafe"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="110" y="190" font-size="66" font-weight="700" fill="#312e81">Quiz Excellence</text>
+<text x="110" y="255" font-size="28" fill="#475569">Practice smarter with engaging quizzes and instant feedback.</text>
+<rect x="110" y="315" width="270" height="66" rx="33" fill="url(#purple)"/>
+<text x="245" y="358" text-anchor="middle" font-size="25" font-weight="700" fill="white">Start a Quiz</text>
+</g>
+<g transform="translate(990 82)">
+<rect width="470" height="390" rx="28" fill="white" stroke="#ddd6fe" stroke-width="3"/>
+<text x="38" y="58" font-family="Arial" font-size="24" font-weight="700" fill="#3730a3">Question 12 of 15</text>
+<text x="38" y="112" font-family="Arial" font-size="25" font-weight="700" fill="#1e293b">Which answer is correct?</text>
+<g font-family="Arial" font-size="21"><rect x="38" y="145" width="394" height="52" rx="14" fill="#f8fafc"/><text x="58" y="179" fill="#334155">A. Option One</text><rect x="38" y="210" width="394" height="52" rx="14" fill="#ede9fe"/><text x="58" y="244" fill="#5b21b6" font-weight="700">B. Correct Answer ✓</text><rect x="38" y="275" width="394" height="52" rx="14" fill="#f8fafc"/><text x="58" y="309" fill="#334155">C. Option Three</text></g>
+</g></svg>
